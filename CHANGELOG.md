@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.19.2](https://github.com/inference-gateway/skills/compare/v0.19.1...v0.19.2) (2026-12-05)
+
+### 👷 CI
+
+* align Dependabot schedule and grouping ([#179](https://github.com/inference-gateway/skills/issues/179)) ([8afca2b](https://github.com/inference-gateway/skills/commit/8afca2b0eba87cd837d90717954509b87037b825))
+* set up orchestrators from repos.yaml ([#182](https://github.com/inference-gateway/skills/issues/182)) ([cc6713d](https://github.com/inference-gateway/skills/commit/cc6713dd0975fd51395a02bc3606d89dcc997eb6))
+
+### 📚 Documentation
+
+* **agents:** document lint tooling, node fallback and build network requirement ([#186](https://github.com/inference-gateway/skills/issues/186)) ([f2d1270](https://github.com/inference-gateway/skills/commit/f2d1270a5df5235a541c7dc0638c0a7def6a09f6))
+
+### 🔧 Miscellaneous
+
+* **catalog:** rebuild catalog.json ([#184](https://github.com/inference-gateway/skills/issues/184)) ([499b3d0](https://github.com/inference-gateway/skills/commit/499b3d0073d30151774116ec19860a41d3be5f8e))
+* **deps:** bump claude-code 2.1.308 -> 2.1.318 ([#175](https://github.com/inference-gateway/skills/issues/175)) ([08bc23c](https://github.com/inference-gateway/skills/commit/08bc23c0383bed178e174c918daba96fed0206ff))
+* **deps:** bump flox dependencies to latest ([#177](https://github.com/inference-gateway/skills/issues/177)) ([e076e6a](https://github.com/inference-gateway/skills/commit/e076e6a4983fe2d3ea72b836eb80e9aa152ea647))
+* **deps:** bump flox dependencies to latest ([#178](https://github.com/inference-gateway/skills/issues/178)) ([c4c2af0](https://github.com/inference-gateway/skills/commit/c4c2af096460353ff11194a65cfa19177d015169))
+* **deps:** bump github/codeql-action ([#190](https://github.com/inference-gateway/skills/issues/190)) ([f839886](https://github.com/inference-gateway/skills/commit/f839886e6182b1d54619abdb0bdde43c94b53e69))
+* **deps:** bump peter-evans/create-pull-request ([#180](https://github.com/inference-gateway/skills/issues/180)) ([c0da767](https://github.com/inference-gateway/skills/commit/c0da767e886fdbb3278b3370703ab8c21214f4c6))
+* **deps:** bump prettier ([#181](https://github.com/inference-gateway/skills/issues/181)) ([23578a8](https://github.com/inference-gateway/skills/commit/23578a8465728a5ba89b4b44406cc5a115540532))
+* **deps:** bump the github-actions group with 2 updates ([#176](https://github.com/inference-gateway/skills/issues/176)) ([e4f0d24](https://github.com/inference-gateway/skills/commit/e4f0d2456460a10bae81a2552df33f9308bf3156))
+* **deps:** bump the github-actions group with 2 updates ([#188](https://github.com/inference-gateway/skills/issues/188)) ([9e73564](https://github.com/inference-gateway/skills/commit/9e735640a7fe0a22d46165f8b7fd724070325841))
+
 ## [0.19.1](https://github.com/inference-gateway/skills/compare/v0.19.0...v0.19.1) (2026-11-10)
 
 ### 👷 CI
