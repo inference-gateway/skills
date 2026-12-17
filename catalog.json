@@ -290,6 +290,29 @@
       }
     },
     {
+      "name": "keyword-clustering",
+      "description": "Cluster and organize keywords into topical groups for SEO. Use when the user asks to \"cluster keywords\", \"group keywords\", \"organize keywords\", \"keyword mapping\", \"topic clusters\", \"keyword grouping\", \"build a content plan\", \"pillar pages\", \"topical authority\", \"semantic clustering\", or pastes a list of keywords.",
+      "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/keyword-clustering",
+      "vendor": "Akii",
+      "license": "MIT",
+      "tags": [
+        "seo",
+        "keywords",
+        "keyword-clustering",
+        "content-planning"
+      ],
+      "categories": [
+        "research",
+        "data"
+      ],
+      "homepage": "https://akii.com/portfolio#search-optimizer",
+      "_source": {
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "ref": "v3.0.4",
+        "fetchedAt": "2026-12-14T10:22:09.530Z"
+      }
+    },
+    {
       "name": "last30days",
       "description": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources.",
       "source": "https://github.com/mvanhorn/last30days-skill/tree/v3.18.4/skills/last30days",

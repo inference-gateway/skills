@@ -461,3 +461,18 @@ skills:
     categories:
       - media
     homepage: https://github.com/heygen-com/hyperframes
+
+  - url: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer
+    ref: v3.0.4
+    path: skills/keyword-clustering/SKILL.md
+    vendor: Akii
+    license: MIT
+    tags:
+      - seo
+      - keywords
+      - keyword-clustering
+      - content-planning
+    categories:
+      - research
+      - data
+    homepage: https://akii.com/portfolio#search-optimizer
