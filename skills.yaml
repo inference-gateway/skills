@@ -476,3 +476,20 @@ skills:
       - research
       - data
     homepage: https://akii.com/portfolio#search-optimizer
+
+  - url: https://github.com/healthvietnam/healthvietnam.com
+    ref: v1.2.0
+    path: skills/medical-qa-research/SKILL.md
+    vendor: Health Vietnam
+    license: CC-BY-4.0
+    tags:
+      - medical
+      - healthcare
+      - clinical-calculators
+      - nutrition
+      - vietnam
+      - multilingual
+      - mcp
+    categories:
+      - research
+    homepage: https://healthvietnam.com
