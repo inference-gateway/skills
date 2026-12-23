@@ -339,6 +339,31 @@
       }
     },
     {
+      "name": "medical-qa-research",
+      "description": "Answer evidence-based medical, condition, symptom, medication, herb-drug interaction, cancer screening, and preventive care questions in 8 languages (vi, en, zh, th, id, lo, km, my) using Health Vietnam's curated clinical library, 60 MCP calculators, 52 quiz methodologies, and Vietnam Medical Directory with mandatory canonical citations and red-flag safety screening.",
+      "source": "https://github.com/healthvietnam/healthvietnam.com/tree/v1.2.0/skills/medical-qa-research",
+      "vendor": "Health Vietnam",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "medical",
+        "healthcare",
+        "clinical-calculators",
+        "nutrition",
+        "vietnam",
+        "multilingual",
+        "mcp"
+      ],
+      "categories": [
+        "research"
+      ],
+      "homepage": "https://healthvietnam.com",
+      "_source": {
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "ref": "v1.2.0",
+        "fetchedAt": "2026-12-23T21:10:02.607Z"
+      }
+    },
+    {
       "name": "mloda",
       "description": "Give an AI agent declarative, deterministic data access via mloda (https://github.com/mloda-ai/mloda) - a Python plugin framework where the caller describes WHAT features or data it needs and mloda resolves HOW to compute or fetch them across a plugin graph, with built-in lineage back to source. Use when an agent needs to check whether an existing mloda plugin already covers a requested feature (see the `mloda-plugins` skill for writing a new one), before requesting structured data or feature aggregations as a tool call instead of writing ad hoc fetch/transform code (the \"LLM Tool Function\" pattern), assembling a multi-source context window declaratively, or chaining retrieval/validation/redaction steps for a RAG pipeline by feature name.",
       "source": "https://github.com/mloda-ai/mloda-skills/tree/main/skills/mloda",
