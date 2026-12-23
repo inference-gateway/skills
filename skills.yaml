@@ -476,3 +476,83 @@ skills:
       - research
       - data
     homepage: https://akii.com/portfolio#search-optimizer
+
+  - url: https://github.com/healthvietnam/healthvietnam.com
+    ref: 7334e6a10983ccb5701b15a32908112174cdd4f5
+    path: skills/medical-qa-research/SKILL.md
+    vendor: Health Vietnam
+    license: CC-BY-4.0
+    tags:
+      - healthcare
+      - clinical-tools
+      - medical-qa
+      - mcp
+      - multilingual
+      - zero-phi
+    categories:
+      - research
+    homepage: https://healthvietnam.com/en/tools
+
+  - url: https://github.com/healthvietnam/healthvietnam.com
+    ref: 7334e6a10983ccb5701b15a32908112174cdd4f5
+    path: skills/lab-result-interpreter/SKILL.md
+    vendor: Health Vietnam
+    license: CC-BY-4.0
+    tags:
+      - healthcare
+      - lab-results
+      - clinical-calculators
+      - ckd-epi
+      - fib-4
+      - mcp
+    categories:
+      - research
+      - data
+    homepage: https://healthvietnam.com/en/tools
+
+  - url: https://github.com/healthvietnam/healthvietnam.com
+    ref: 7334e6a10983ccb5701b15a32908112174cdd4f5
+    path: skills/nutrition-and-diet-planner/SKILL.md
+    vendor: Health Vietnam
+    license: CC-BY-4.0
+    tags:
+      - nutrition
+      - bmi
+      - tdee
+      - who-asia-pacific
+      - healthcare
+      - mcp
+    categories:
+      - research
+      - data
+    homepage: https://healthvietnam.com/en/tools
+
+  - url: https://github.com/healthvietnam/healthvietnam.com
+    ref: 7334e6a10983ccb5701b15a32908112174cdd4f5
+    path: skills/maternal-and-family-wellness/SKILL.md
+    vendor: Health Vietnam
+    license: CC-BY-4.0
+    tags:
+      - maternal-health
+      - pediatrics
+      - preventive-care
+      - healthcare
+      - mcp
+    categories:
+      - research
+    homepage: https://healthvietnam.com/en/tools
+
+  - url: https://github.com/healthvietnam/healthvietnam.com
+    ref: 7334e6a10983ccb5701b15a32908112174cdd4f5
+    path: skills/sea-multilingual-health-navigator/SKILL.md
+    vendor: Health Vietnam
+    license: CC-BY-4.0
+    tags:
+      - southeast-asia
+      - vietnam
+      - multilingual
+      - public-health
+      - mcp
+    categories:
+      - research
+    homepage: https://healthvietnam.com
