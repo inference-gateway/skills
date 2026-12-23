@@ -313,6 +313,31 @@
       }
     },
     {
+      "name": "lab-result-interpreter",
+      "description": "Interpret routine and specialty clinical lab results (HbA1c, Sampson-NIH 2020 lipid panel, kidney eGFR CKD-EPI 2021 & KFRE, liver FIB-4 & Bedogni FLI, HOMA-IR/TyG, CBC/ANC, Thyroid TSH/FT4, Hepatitis B REACH-B/mPAGE-B, and SI vs US unit conversion) using Health Vietnam's 60 peer-reviewed MCP calculators and localized methodology dossiers in 8 languages.",
+      "source": "https://github.com/healthvietnam/healthvietnam.com/tree/7334e6a10983ccb5701b15a32908112174cdd4f5/skills/lab-result-interpreter",
+      "vendor": "Health Vietnam",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "healthcare",
+        "lab-results",
+        "clinical-calculators",
+        "ckd-epi",
+        "fib-4",
+        "mcp"
+      ],
+      "categories": [
+        "research",
+        "data"
+      ],
+      "homepage": "https://healthvietnam.com/en/tools",
+      "_source": {
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "ref": "7334e6a10983ccb5701b15a32908112174cdd4f5",
+        "fetchedAt": "2026-12-23T21:11:00.577Z"
+      }
+    },
+    {
       "name": "last30days",
       "description": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources.",
       "source": "https://github.com/mvanhorn/last30days-skill/tree/v3.18.4/skills/last30days",
@@ -336,6 +361,53 @@
         "url": "https://github.com/mvanhorn/last30days-skill",
         "ref": "v3.18.4",
         "fetchedAt": "2026-09-06T13:18:46.993Z"
+      }
+    },
+    {
+      "name": "maternal-and-family-wellness",
+      "description": "Support pregnancy due-date, GWG & preeclampsia screening, ovulation, pediatric fever dosing, Vietnam vaccine schedules, child BMI/milestones, VNHA/ESC 7-day HBPM blood pressure, senior FRAIL/STEADI fall prevention, sleep & MET exercise zones using Health Vietnam's 60 MCP calculators, 52 quiz methodologies, and 8-language guides.",
+      "source": "https://github.com/healthvietnam/healthvietnam.com/tree/7334e6a10983ccb5701b15a32908112174cdd4f5/skills/maternal-and-family-wellness",
+      "vendor": "Health Vietnam",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "maternal-health",
+        "pediatrics",
+        "preventive-care",
+        "healthcare",
+        "mcp"
+      ],
+      "categories": [
+        "research"
+      ],
+      "homepage": "https://healthvietnam.com/en/tools",
+      "_source": {
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "ref": "7334e6a10983ccb5701b15a32908112174cdd4f5",
+        "fetchedAt": "2026-12-23T21:11:00.577Z"
+      }
+    },
+    {
+      "name": "medical-qa-research",
+      "description": "Answer evidence-based medical, condition, symptom, medication, herb-drug interaction, cancer screening, and preventive care questions in 8 languages (vi, en, zh, th, id, lo, km, my) using Health Vietnam's curated clinical library, 60 MCP calculators, 52 quiz methodologies, and Vietnam Medical Directory with mandatory canonical citations and red-flag safety screening.",
+      "source": "https://github.com/healthvietnam/healthvietnam.com/tree/7334e6a10983ccb5701b15a32908112174cdd4f5/skills/medical-qa-research",
+      "vendor": "Health Vietnam",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "healthcare",
+        "clinical-tools",
+        "medical-qa",
+        "mcp",
+        "multilingual",
+        "zero-phi"
+      ],
+      "categories": [
+        "research"
+      ],
+      "homepage": "https://healthvietnam.com/en/tools",
+      "_source": {
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "ref": "7334e6a10983ccb5701b15a32908112174cdd4f5",
+        "fetchedAt": "2026-12-23T21:11:00.577Z"
       }
     },
     {
@@ -412,6 +484,31 @@
         "url": "https://github.com/heygen-com/hyperframes",
         "ref": "v0.8.43",
         "fetchedAt": "2026-09-16T21:42:26.915Z"
+      }
+    },
+    {
+      "name": "nutrition-and-diet-planner",
+      "description": "Calculate WHO Asia-Pacific BMI, BMR, TDEE, WHtR visceral fat risk, GLP-1/fitness protein targets, daily macros, Vietnam sodium/salt intake, supplement Upper Limit (UL) safety, diabetes plate, and bone calcium using Health Vietnam's 60 MCP calculators, 52 quiz methodologies, and 8-language nutrition guides.",
+      "source": "https://github.com/healthvietnam/healthvietnam.com/tree/7334e6a10983ccb5701b15a32908112174cdd4f5/skills/nutrition-and-diet-planner",
+      "vendor": "Health Vietnam",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "nutrition",
+        "bmi",
+        "tdee",
+        "who-asia-pacific",
+        "healthcare",
+        "mcp"
+      ],
+      "categories": [
+        "research",
+        "data"
+      ],
+      "homepage": "https://healthvietnam.com/en/tools",
+      "_source": {
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "ref": "7334e6a10983ccb5701b15a32908112174cdd4f5",
+        "fetchedAt": "2026-12-23T21:11:00.577Z"
       }
     },
     {
@@ -524,6 +621,29 @@
       "homepage": "https://github.com/letsgetrusty/learn",
       "language": "rust",
       "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg"
+    },
+    {
+      "name": "sea-multilingual-health-navigator",
+      "description": "Navigate 28 clinical specialties, 60 clinical calculators, 52 interactive health quizzes, public methodology centers, and A-Z health directories across 8 Southeast Asian & international languages (vi, en, zh, th, id, lo, km, my) on Health Vietnam.",
+      "source": "https://github.com/healthvietnam/healthvietnam.com/tree/7334e6a10983ccb5701b15a32908112174cdd4f5/skills/sea-multilingual-health-navigator",
+      "vendor": "Health Vietnam",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "southeast-asia",
+        "vietnam",
+        "multilingual",
+        "public-health",
+        "mcp"
+      ],
+      "categories": [
+        "research"
+      ],
+      "homepage": "https://healthvietnam.com",
+      "_source": {
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "ref": "7334e6a10983ccb5701b15a32908112174cdd4f5",
+        "fetchedAt": "2026-12-23T21:11:00.577Z"
+      }
     },
     {
       "name": "skill-creator",
